@@ -13,3 +13,8 @@
 </body>
 </html>
 ```
+## Mein Bild
+
+![Mein Affenbild](https://raw.githubusercontent.com/yannis-belili/gist-bilder/main/monkey.jpg)
+
+*Dieses Bild habe ich von Unsplash heruntergeladen und in meinem GitHub-Repository gespeichert.*
