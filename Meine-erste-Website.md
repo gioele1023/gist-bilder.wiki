@@ -22,6 +22,6 @@ In dieser Seite zeige ich meinen Beispielcode aus der Gist-Übung. Mit diesem HT
 
 ## Mein Bild
 
-![Mein Affenbild](https://raw.githubusercontent.com/gist-bilder/main/monkey.jpg)
+![Mein Affenbild](HIER_DEINE_BILD_URL_EINFÜGEN)
 
-**Bildbeschreibung:** Das Bild zeigt einen Affen. Ich habe dieses lizenzfreie Bild für meine erste Website ausgewählt und in meiner HTML-Datei eingebunden.
+**Bildbeschreibung:** Das Bild zeigt einen Affen. Ich habe dieses Bild für meine erste Website ausgewählt und in meinem Gist gespeichert.
