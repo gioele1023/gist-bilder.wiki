@@ -1,5 +1,27 @@
-# Willkommen in meinem Wiki
+# Meine erste Website
 
-In diesem Wiki dokumentiere ich meine GitHub-Übungen. Hier findest du meinen Beispielcode aus dem vorherigen Gist-Auftrag sowie das dazugehörige Bild.
+In dieser Seite zeige ich meinen Beispielcode aus der Gist-Übung. Mit diesem HTML-Code habe ich meine erste einfache Website erstellt.
 
-Das Wiki dient dazu, Informationen und Code übersichtlich zu sammeln und mit anderen zu teilen.
+## Mein HTML-Code
+
+```html
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Meine erste Website</title>
+</head>
+<body>
+    <h1>Meine erste Website</h1>
+    <p>Das ist meine erste Website mit GitHub Gist.</p>
+    <script src="https://gist.github.com/gioele1023/678ef31ce1413a143998d0769605f9df.js"></script>
+    <img src="https://raw.githubusercontent.com/gioele1023/gist-bilder/main/monkey.jpg" alt="Mein Affenbild" width="400">
+</body>
+</html>
+```
+
+## Mein Bild
+
+![Mein Affenbild](https://raw.githubusercontent.com/gioele1023/gist-bilder/main/monkey.jpg)
+
+**Bildbeschreibung:** Das Bild zeigt einen Affen. Ich habe das Bild für meine erste Website ausgewählt und in einem separaten GitHub-Repository gespeichert.
